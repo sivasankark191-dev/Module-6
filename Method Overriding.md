@@ -12,9 +12,14 @@ To write a Python program that demonstrates class inheritance by creating a pare
 5. Use a `for` loop to iterate over both objects.
 6. Within the loop, call the `type()` method using the loop variable.
 7. Output will demonstrate method overriding: printing `"fish"` and `"shark"` accordingly.
-
+   
 ## 💻 PROGRAM:
 
+<img width="475" height="270" alt="image" src="https://github.com/user-attachments/assets/5252b1a5-4745-4363-b8aa-65d9fe5e41b7" />
+
+
 ## OUTPUT
+<img width="545" height="75" alt="image" src="https://github.com/user-attachments/assets/25347c07-0630-412e-a76d-13f6f705948c" />
 
 ## RESULT
+Thus the Given Program is Successfully Done
