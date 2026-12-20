@@ -27,9 +27,13 @@ To create an **abstract class** named `Shape` with an **abstract method** `calcu
    - Call their `calculate_area()` methods.
 
 ---
-
 ## 💻 Program
 
+<img width="577" height="500" alt="image" src="https://github.com/user-attachments/assets/210f364a-73e2-4660-bf7c-bd4896db2348" />
+
+
 ## Output
+<img width="547" height="77" alt="image" src="https://github.com/user-attachments/assets/eb3e1f87-6be7-4e4b-8578-23a7af01f613" />
 
 ## Result
+Thus the Given Program is Successfully Done
